@@ -21,5 +21,8 @@ Acme is a B2B SaaS startup selling project management tools to mid-size companie
 - Validate vendor coverage and renewals
 - Confirm onboarding steps for new hires
 
+## Diagrams
+Some playbooks and procedures include a Mermaid diagram, which GitHub shows as a picture. When the steps in one of these files change, update its diagram in the same edit. For new diagrams, use a Mermaid block in the markdown file instead of an image.
+
 ## Practice Sandbox
 These files are the practice content for the GitHub 101 lesson. Readers should feel free to edit, reorganize, or add to anything here — that's the whole point. Try creating a branch, making a change to one of these files, committing it, and opening a pull request. If something breaks, Git makes it easy to undo. Encourage experimentation.
