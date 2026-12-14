@@ -1,5 +1,13 @@
 # Vendor Management Playbook
 
+```mermaid
+flowchart LR
+    A["Intake<br/>Requirements, security details, approvers"] --> B["Evaluation<br/>Pricing, contract terms, risks"]
+    B --> C["Ongoing management<br/>Performance, SLAs, issue log"]
+    C --> D["Quarterly business review"]
+    D --> C
+```
+
 ## Vendor Intake
 - Gather requirements and scope.
 - Collect security and compliance details.

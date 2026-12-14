@@ -8,6 +8,15 @@ This procedure outlines the steps required to plan and execute the 2026 office r
 - 3 months out: Finalize floor plan and vendors.
 - 1 month out: Communicate move details to staff.
 
+```mermaid
+timeline
+    6 months out : Confirm lease dates and budget
+    3 months out : Finalize floor plan and vendors
+    1 month out : Communicate move details to staff
+    Move : Movers and IT support
+         : Final walkthrough and handover
+```
+
 ## Execution
 - Schedule movers and IT support.
 - Label equipment and assign responsibilities.
